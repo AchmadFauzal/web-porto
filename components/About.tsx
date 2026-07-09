@@ -48,12 +48,12 @@ export default function About() {
             <div className="grid sm:grid-cols-2 gap-5 pt-4">
 
               <div className="bg-slate-800 p-5 rounded-2xl border border-slate-700">
-                <h4 className="text-blue-400 text-3xl font-bold">3.64</h4>
+                <h4 className="text-blue-400 text-3xl font-bold">3.68</h4>
                 <p className="text-gray-300 mt-2">Cumulative GPA</p>
               </div>
 
               <div className="bg-slate-800 p-5 rounded-2xl border border-slate-700">
-                <h4 className="text-blue-400 text-3xl font-bold">3.89</h4>
+                <h4 className="text-blue-400 text-3xl font-bold">4.00</h4>
                 <p className="text-gray-300 mt-2">Last Semester GPA</p>
               </div>
 
